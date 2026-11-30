@@ -25,7 +25,9 @@ public class Rotationdevice : MonoBehaviour
         playerTransform.rotation = Quaternion.Euler(playerRotation);
         transform.localRotation = Quaternion.Euler(cameraRotation);
 
-        transform.position = playerTransform.position;
+        transform.position = Vector3.Lerp(transform.position, playerTransform.position, 5 * Time.deltaTime);
+       
+        
     
     }
 
